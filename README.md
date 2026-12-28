@@ -1,17 +1,7 @@
 # Phase 21 — Project 21: Document Question-Answering System
 
-flowchart TD
-    A[Real Documents] --> B[Document Processing]
-    B --> C[Text Chunking]
-    C --> D[Embedding Generation]
-    D --> E[Vector Database]
-    F[User Question] --> G[Question Embedding]
-    G --> H[Semantic Search]
-    E --> H
-    H --> I[Relevant Document Chunks]
-    I --> J[LLM Answer Generation]
-    F --> J
-    J --> K[Answer with Sources]
+<img width="960" height="1752" alt="image" src="https://github.com/user-attachments/assets/c2fc9666-96dd-4455-a1f7-3707cef11343" />
+
 
 **Goal:** Answer natural-language questions from real source documents with inspectable evidence. Learn RAG, document ingestion, embeddings, vector databases, Transformer extractive QA, local generation, benchmark design and failure analysis.
 
