@@ -1,0 +1,49 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# API keys and credentials
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+credentials.json
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Model caches
+.cache/
+huggingface_cache/
+
+# Logs
+logs/
+*.log
+
+# Complete project archive
+Phase_21_Project_21_Document_Question_Answering_System.zip
+
+# Temporary files
+*.tmp
+
+# Test cache
+.pytest_cache/
+
+# Operating system files
+Thumbs.db
+.DS_Store

@@ -1,0 +1,52 @@
+"""Cited retrieval-augmented generation with conservative evidence handling."""
+import re,json,time
+import numpy as np
+from .settings import INDEX
+from .retrieve import Retriever
+from .models import Generator
+ABSTAIN='I could not find enough evidence in the indexed documents to answer this question.'
+def normalize(text):return ' '.join(re.findall(r'[a-z0-9_]+',text.lower()))
+def contains(text,answer):
+    n=normalize(answer)
+    return bool(n) and (' '+n+' ') in (' '+normalize(text)+' ')
+class QA:
+    def __init__(self,index=INDEX,retriever=None,generator=None,threshold=None):
+        self.retriever=retriever or Retriever(index)
+        self.generator=generator
+        if threshold is None:
+            calibration=index/'calibration.json'
+            threshold=json.loads(calibration.read_text())['threshold'] if calibration.exists() else .30
+        self.threshold=float(threshold)
+    def llm(self):
+        if self.generator is None:self.generator=Generator()
+        return self.generator
+    def answer(self,question,k=5,method='hybrid',use_llm=True):
+        question=question.strip()
+        if not question or len(question)>1000:raise ValueError('Use 1–1000 characters.')
+        start=time.perf_counter();hits=self.retriever.search(question,k,method)
+        # Gate based on strongest cosine score amongst the retrieved candidates, never on RRF.
+        max_score=max(x['dense_score'] for x in hits)
+        result={'question':question,'retrieval_method':method,'threshold':self.threshold,'max_dense_score':max_score,'retrieved':hits,'citations':[],'raw_generation':None}
+        def finish(answer,status,citations):
+            result.update(answer=answer,status=status,citations=citations,latency_seconds=round(time.perf_counter()-start,4))
+            return result
+        if max_score<self.threshold:return finish(ABSTAIN,'abstained',[])
+        # Put the question first, and limit context to two short chunks to fit the model budget.
+        context=hits[:2]
+        if use_llm:
+            prompt='Answer the question using only the context. Give a short answer from the context. If the context does not answer, say unknown.\nQuestion: '+question+'\nContext:\n'+'\n'.join(f"{c['heading']}: {c['text']}" for c in context)+'\nAnswer:'
+            gen=self.llm().generate(prompt)
+            result['raw_generation']=gen
+            if normalize(gen) in {'unknown','not enough information','i don t know','cannot answer','unanswerable'}:return finish(ABSTAIN,'abstained',[])
+            verified=[c for c in context if contains(c['text'],gen)]
+            if gen and verified:return finish(gen,'generated_text_match',verified[:1])
+        # Fallback: cite a verbatim sentence/window rather than unsupported generative claims.
+        candidates=[]
+        for c in hits[:3]:
+            for s in re.split(r'(?<=[.!?])\s+(?=[A-Z])',c['text']):
+                if len(s.split())>=5:candidates.append((s,c))
+        if not candidates:return finish(ABSTAIN,'abstained',[])
+        E=self.retriever.embedder
+        vec=E.encode([question]+[s for s,c in candidates])
+        ix=int(np.argmax(vec[1:]@vec[0]));s,c=candidates[ix]
+        return finish(s,'extractive_evidence',[c])

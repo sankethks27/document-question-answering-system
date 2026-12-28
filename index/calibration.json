@@ -1,0 +1,8 @@
+{
+  "threshold": 0.3880710303783417,
+  "dev_balanced_accuracy": 1.0,
+  "dev_accept_rate_answerable": 1.0,
+  "dev_reject_rate_unanswerable": 1.0,
+  "dev_questions": 12,
+  "selection": "max balanced accuracy on dev; tie favors rejection then lower threshold"
+}

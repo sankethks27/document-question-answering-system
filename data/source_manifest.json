@@ -1,0 +1,182 @@
+[
+  {
+    "path": "data/original/appetite.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/appetite.rst",
+    "bytes": 4507,
+    "sha256": "c5766ddd864601b50b54a1882f2fbec67945d421339ddea67cd545d3b0ffad55"
+  },
+  {
+    "path": "data/original/interpreter.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/interpreter.rst",
+    "bytes": 6503,
+    "sha256": "aad98b0071949d2b97ca2a93a898c5cb1e64347b67b8c7b16053f6a8f3cd87af"
+  },
+  {
+    "path": "data/original/introduction.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/introduction.rst",
+    "bytes": 18959,
+    "sha256": "db919b049a48e7acd17869e2cabeec71060f552fa041a99fc3bf527b7da36a25"
+  },
+  {
+    "path": "data/original/controlflow.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/controlflow.rst",
+    "bytes": 40828,
+    "sha256": "1e589edc233e3654a8a64073e1cce668304453c1d64e163955df8e08dec73f66"
+  },
+  {
+    "path": "data/original/datastructures.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/datastructures.rst",
+    "bytes": 24809,
+    "sha256": "c83633cfaa116c223eb4eacaf454f444591257f5340bae4f741726335029cf48"
+  },
+  {
+    "path": "data/original/modules.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/modules.rst",
+    "bytes": 25544,
+    "sha256": "5103a4f1a7571e79382299c36e77fddaffc6744c232616438f8678e123aaac03"
+  },
+  {
+    "path": "data/original/inputoutput.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/inputoutput.rst",
+    "bytes": 20798,
+    "sha256": "210f867a77f007c622ca3b268c0962fb49550adec8bedea5f7bb2926a6443795"
+  },
+  {
+    "path": "data/original/errors.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/errors.rst",
+    "bytes": 23111,
+    "sha256": "5abcceab4358053665c35497a23772773718a54325af861bb0640a9efba00f7e"
+  },
+  {
+    "path": "data/original/classes.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/classes.rst",
+    "bytes": 37042,
+    "sha256": "fd28b82a81acda33c4997dc931ab63d5a4fea4ef65d820b579dcf2d4bf7304a4"
+  },
+  {
+    "path": "data/original/stdlib.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/stdlib.rst",
+    "bytes": 11407,
+    "sha256": "b21e1b4adf2f2cd0c0c7b218a8562d1a7b3a6a17e06453e246b09d5d6ab7030c"
+  },
+  {
+    "path": "data/original/stdlib2.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/stdlib2.rst",
+    "bytes": 15197,
+    "sha256": "f91102359e360dd1d4dfc47f1e3c7c9b77c8eeeb47bfa4e805970cbe19c30388"
+  },
+  {
+    "path": "data/original/venv.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/venv.rst",
+    "bytes": 7416,
+    "sha256": "f9dac36833979e1e2885ea9bdb1975548b6ff6fca7f57bb3ba6a77810c93d7ac"
+  },
+  {
+    "path": "data/original/whatnow.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/whatnow.rst",
+    "bytes": 3197,
+    "sha256": "f2f4243d916a0403c405cfc74f643e715af121223b771fd620ff7361cfbeff38"
+  },
+  {
+    "path": "data/original/floatingpoint.rst",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/Doc/tutorial/floatingpoint.rst",
+    "bytes": 13025,
+    "sha256": "8e648340d27e4ad469e40a53f8b47389d8490a7b10ea828f0bc76186c3863a55"
+  },
+  {
+    "path": "data/original/PYTHON_LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/python/cpython/v3.12.10/LICENSE",
+    "bytes": 13936,
+    "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+  },
+  {
+    "path": "models/embedding/model_quint8_avx2.onnx",
+    "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/321b1453a093b6ed637ddb765600dbdd288610c8/onnx/model_quint8_avx2.onnx",
+    "bytes": 23046789,
+    "sha256": "b941bf19f1f1283680f449fa6a7336bb5600bdcd5f84d10ddc5cd72218a0fd21"
+  },
+  {
+    "path": "models/embedding/tokenizer.json",
+    "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/321b1453a093b6ed637ddb765600dbdd288610c8/tokenizer.json",
+    "bytes": 466247,
+    "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+  },
+  {
+    "path": "models/embedding/config.json",
+    "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/321b1453a093b6ed637ddb765600dbdd288610c8/config.json",
+    "bytes": 612,
+    "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41"
+  },
+  {
+    "path": "models/embedding/README.md",
+    "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/321b1453a093b6ed637ddb765600dbdd288610c8/README.md",
+    "bytes": 10659,
+    "sha256": "766a000da416a8a45760fce75dd387cc2ba3a358f7c58b4813a7b222ddb32471"
+  },
+  {
+    "path": "models/generator/encoder_model_quantized.onnx",
+    "url": "https://huggingface.co/Xenova/flan-t5-small/resolve/624f447d2e4e10577e67289135979432d103bbf1/onnx/encoder_model_quantized.onnx",
+    "bytes": 35759127,
+    "sha256": "968ce399b8dcdfd4c36833db51e9f78f327f7272ee9e2777fc2b3c8693208e90"
+  },
+  {
+    "path": "models/generator/decoder_model_quantized.onnx",
+    "url": "https://huggingface.co/Xenova/flan-t5-small/resolve/624f447d2e4e10577e67289135979432d103bbf1/onnx/decoder_model_quantized.onnx",
+    "bytes": 58943318,
+    "sha256": "7f090cbd1281a9c896a070b424ceb18df45da6e78d16895a14c72387708db216"
+  },
+  {
+    "path": "models/generator/tokenizer.json",
+    "url": "https://huggingface.co/Xenova/flan-t5-small/resolve/624f447d2e4e10577e67289135979432d103bbf1/tokenizer.json",
+    "bytes": 2422164,
+    "sha256": "d7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335"
+  },
+  {
+    "path": "models/generator/tokenizer_config.json",
+    "url": "https://huggingface.co/Xenova/flan-t5-small/resolve/624f447d2e4e10577e67289135979432d103bbf1/tokenizer_config.json",
+    "bytes": 2349,
+    "sha256": "8463612fde6595bf924e405f08192e1c58887e71332db2b9b287052dd3e180e1"
+  },
+  {
+    "path": "models/generator/config.json",
+    "url": "https://huggingface.co/Xenova/flan-t5-small/resolve/624f447d2e4e10577e67289135979432d103bbf1/config.json",
+    "bytes": 1532,
+    "sha256": "a405fa336368f00e595e3a3f8f445e0318996f6d277008df11a577425a58e28d"
+  },
+  {
+    "path": "models/generator/README.md",
+    "url": "https://huggingface.co/Xenova/flan-t5-small/resolve/624f447d2e4e10577e67289135979432d103bbf1/README.md",
+    "bytes": 502,
+    "sha256": "72d656bcbc66a341de0393ae76cbdfda25e917a36c91a757d62c7ebddb84ef8c"
+  },
+  {
+    "path": "models/APACHE_LICENSE.txt",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "models/reader/model_quantized.onnx",
+    "url": "https://huggingface.co/Xenova/distilbert-base-cased-distilled-squad/resolve/bdbb0a5e9c617c3c7ea9f3cbaf2be3ad871bcd7d/onnx/model_quantized.onnx",
+    "bytes": 65811627,
+    "sha256": "fb134f63a53c22ce070ccaedd3a299b57ed546e71ab391579e418e8d0bd69ee6"
+  },
+  {
+    "path": "models/reader/tokenizer.json",
+    "url": "https://huggingface.co/Xenova/distilbert-base-cased-distilled-squad/resolve/bdbb0a5e9c617c3c7ea9f3cbaf2be3ad871bcd7d/tokenizer.json",
+    "bytes": 668923,
+    "sha256": "343989712a36cd8b253efeaf8baf6a08b9d2583f78e395e83832e8ee9f8d8ee1"
+  },
+  {
+    "path": "models/reader/config.json",
+    "url": "https://huggingface.co/Xenova/distilbert-base-cased-distilled-squad/resolve/bdbb0a5e9c617c3c7ea9f3cbaf2be3ad871bcd7d/config.json",
+    "bytes": 569,
+    "sha256": "7fb86e3e72b743b46c4aae43933e0e8cd5b5691e2a4884c795a68845f56f2e99"
+  },
+  {
+    "path": "models/reader/README.md",
+    "url": "https://huggingface.co/Xenova/distilbert-base-cased-distilled-squad/resolve/bdbb0a5e9c617c3c7ea9f3cbaf2be3ad871bcd7d/README.md",
+    "bytes": 1187,
+    "sha256": "fc6818ceabb3b47797c8fb502dda0842dd04017b025f6575b3ff5c373d72d906"
+  }
+]

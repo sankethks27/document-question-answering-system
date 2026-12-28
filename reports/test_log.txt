@@ -1,0 +1,20 @@
+test_abstention (test_project.ProjectTests.test_abstention) ... ok
+test_benchmark_gold_evidence (test_project.ProjectTests.test_benchmark_gold_evidence) ... ok
+test_custom_document_ingest (test_project.ProjectTests.test_custom_document_ingest) ... ok
+test_documents (test_project.ProjectTests.test_documents) ... ok
+test_embeddings (test_project.ProjectTests.test_embeddings) ... ok
+test_generator_locally (test_project.ProjectTests.test_generator_locally) ... ok
+test_handler_contract (test_project.ProjectTests.test_handler_contract) ... ok
+test_input_validation (test_project.ProjectTests.test_input_validation) ... ok
+test_metadata_reconciles (test_project.ProjectTests.test_metadata_reconciles) ... ok
+test_pdf_ingest (test_project.ProjectTests.test_pdf_ingest) ... ok
+test_rag_supported (test_project.ProjectTests.test_rag_supported) ... ok
+test_reader_returns_source_span (test_project.ProjectTests.test_reader_returns_source_span) ... ok
+test_search_methods (test_project.ProjectTests.test_search_methods) ... ok
+test_source_hashes (test_project.ProjectTests.test_source_hashes) ... ok
+test_source_locations (test_project.ProjectTests.test_source_locations) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 6.326s
+
+OK

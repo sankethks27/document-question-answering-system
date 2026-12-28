@@ -1,0 +1,8 @@
+Executing cell 1
+Executing cell 2
+Executing cell 3
+Executing cell 4
+Executing cell 5
+Executing cell 6
+Executing cell 7
+Saved 14 cells; executed 7 code cells. HTML exported from verified executed notebook.
