@@ -8,7 +8,7 @@
 
 ### Document Question-Answering Application
 
-![RAG Application](screenshots/application.png)
+![RAG Application](reports/figures/09_document_qa_overview.png)
 
 **Goal:** Answer natural-language questions from real source documents with inspectable evidence. Learn RAG, document ingestion, embeddings, vector databases, Transformer extractive QA, local generation, benchmark design and failure analysis.
 
