@@ -1,7 +1,14 @@
 # Phase 21 — Project 21: Document Question-Answering System
 
+## Mermaid-Diagram-Flow-Chart
+
 <img width="960" height="1752" alt="image" src="https://github.com/user-attachments/assets/c2fc9666-96dd-4455-a1f7-3707cef11343" />
 
+## Project Results
+
+### Document Question-Answering Application
+
+![RAG Application](screenshots/application.png)
 
 **Goal:** Answer natural-language questions from real source documents with inspectable evidence. Learn RAG, document ingestion, embeddings, vector databases, Transformer extractive QA, local generation, benchmark design and failure analysis.
 
