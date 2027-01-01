@@ -10,6 +10,10 @@
 
 ![RAG Application](reports/figures/09_document_qa_overview.png)
 
+## Streamlit Live Application
+
+https://sanketh-document-rag.streamlit.app/
+
 **Goal:** Answer natural-language questions from real source documents with inspectable evidence. Learn RAG, document ingestion, embeddings, vector databases, Transformer extractive QA, local generation, benchmark design and failure analysis.
 
 ## What is bundled
